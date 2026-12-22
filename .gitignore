@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Media / generated artifacts (keep repository lightweight & clean)
+clips/
+my_clips/*
+!my_clips/.gitkeep
+preview/
+work/
+work_v2/
+work_auto_scan/
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.ogv
+*.mp3
+*.wav
+*.m4a
+*.jpg
+*.png
+
+# Local scratch & ad-hoc scripts
+candidates.json
+config.json
+config_v2.json
+auto_config.json
+fetch_clips.py
+fetch_extra_clips.py
+download_5clips.py
+inspect_clips.py
+
+# Environment
+.env*

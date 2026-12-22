@@ -1,0 +1,70 @@
+{
+  "header_line1": "ドラレコが捉えた",
+  "header_line2": "衝撃の瞬間 TOP5",
+  "voice": "ja-JP-KeitaNeural",
+  "voice_rate": "+18%",
+  "bgm_volume": 0.16,
+  "items": [
+    {
+      "rank": 5,
+      "clip": "clips/rank4_highway_crash.webm",
+      "start": 7.5,
+      "duration": 9.0,
+      "crop_x": 0.65,
+      "short_label": "吹雪の高速でスピン",
+      "caption_lines": ["吹雪の高速道路で突然スピン！", "大型トラックの目前に飛び出す！"],
+      "narration": "第5位！視界不良の雪道で車がコントロールを失い、大型トラックの目の前に急スピン！",
+      "credit": "Source: Wikimedia Commons (Public Domain)"
+    },
+    {
+      "rank": 4,
+      "clip": "clips/car_crash_slovenia.webm",
+      "start": 90.5,
+      "duration": 9.0,
+      "crop_x": 0.5,
+      "short_label": "信号待ち中に追突",
+      "caption_lines": ["普通に信号待ちしていただけなのに…", "まさかの後方から激突！"],
+      "narration": "第4位！交差点で普通に信号待ちをしていた瞬間、後ろからノーブレーキで追突されます！",
+      "credit": "Source: Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "rank": 3,
+      "clip": "clips/jp_kumamoto_ic.webm",
+      "start": 10.5,
+      "duration": 8.5,
+      "crop_x": 0.5,
+      "short_label": "目の前で道路が裂ける",
+      "caption_lines": ["日本の高速を走行中…", "目の前の路面が突然崩壊！"],
+      "replay_caption_lines": ["スローでもう一度！", "あと1秒遅ければ突っ込んでいた…"],
+      "narration": "第3位！日本の高速道路を走っていた直後、目の前のアスファルトが突然裂けて土煙が上がります！",
+      "replay": {"start": 13.5, "duration": 1.5, "speed": 0.5},
+      "credit": "Source: Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "rank": 2,
+      "clip": "clips/rank3_11foot8_bridge.webm",
+      "start": 2.5,
+      "duration": 8.0,
+      "crop_x": 0.65,
+      "short_label": "伝説の橋で屋根大破",
+      "caption_lines": ["高さ制限を完全無視！", "伝説の橋でトラックの屋根が大破！"],
+      "replay_caption_lines": ["スロー再生で見ると…", "橋桁に屋根が丸ごと剥がされる！"],
+      "narration": "第2位！高さ制限を無視して突っ込んだトラックが、伝説の橋に激突して屋根が丸ごと大破！",
+      "replay": {"start": 5.5, "duration": 1.5, "speed": 0.5},
+      "credit": "Source: 11foot8.com / Wikimedia Commons (CC BY 3.0)"
+    },
+    {
+      "rank": 1,
+      "clip": "clips/rank2_runaway_truck.webm",
+      "start": 19.5,
+      "duration": 9.5,
+      "crop_x": 0.5,
+      "short_label": "ブレーキ故障で神回避",
+      "caption_lines": ["ブレーキ故障の36トントラック！", "スクールバス目前で奇跡の神回避！"],
+      "replay_caption_lines": ["0.5倍速で神回避の瞬間！", "対向車とバスの隙間を紙一重！"],
+      "narration": "そして第1位！ブレーキが完全に壊れた超大型トラックが、停車中のスクールバスを紙一重で神回避！",
+      "replay": {"start": 24.0, "duration": 1.5, "speed": 0.5},
+      "credit": "Source: Wikimedia Commons (Public Domain)"
+    }
+  ]
+}

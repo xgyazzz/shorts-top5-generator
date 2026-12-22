@@ -1,0 +1,65 @@
+{
+  "header_line1": "ドラレコが捉えた",
+  "header_line2": "ヤバいあおり運転 TOP5",
+  "voice": "ja-JP-KeitaNeural",
+  "voice_rate": "+18%",
+  "bgm_volume": 0.16,
+  "items": [
+    {
+      "rank": 5,
+      "clip": "my_clips/5_clip.mp4",
+      "start": 0.0,
+      "duration": 9.0,
+      "crop_x": 0.5,
+      "short_label": "無理やり強引割り込み",
+      "caption_lines": ["ウインカーなしで急割り込み！", "あと数センチで接触寸前…"],
+      "narration": "第5位！ウインカーも出さず、目の前に強引に割り込んでくる危険車両！"
+    },
+    {
+      "rank": 4,
+      "clip": "my_clips/4_clip.mp4",
+      "start": 0.0,
+      "duration": 9.0,
+      "crop_x": 0.5,
+      "short_label": "高速での急ブレーキ",
+      "caption_lines": ["高速道路でまさかの急停車！", "後ろから追突しかける…"],
+      "narration": "第4位！高速道路の追い越し車線で、目の前でいきなり急ブレーキ！"
+    },
+    {
+      "rank": 3,
+      "clip": "my_clips/3_clip.mp4",
+      "start": 0.0,
+      "duration": 8.5,
+      "crop_x": 0.5,
+      "short_label": "執拗な幅寄せ＆蛇行",
+      "caption_lines": ["隣車線から何度も幅寄せ！", "逃げ場がない恐怖の瞬間…"],
+      "replay_caption_lines": ["スローでもう一度！", "完全に当てに来ている動き…"],
+      "narration": "第3位！並走しながら何度も幅寄せしてくる悪質な危険運転！",
+      "replay": {"start": 4.0, "duration": 1.5, "speed": 0.5}
+    },
+    {
+      "rank": 2,
+      "clip": "my_clips/2_clip.mp4",
+      "start": 0.0,
+      "duration": 8.5,
+      "crop_x": 0.5,
+      "short_label": "車から降りて怒鳴る",
+      "caption_lines": ["道路の真ん中で停車！", "運転手が降りて詰め寄る…"],
+      "replay_caption_lines": ["0.5倍速でもう一度！", "絶対にドアは開けてはいけない！"],
+      "narration": "第2位！道路の真ん中で車を止め、運転手が降りて詰め寄ってくる衝撃の瞬間！",
+      "replay": {"start": 4.0, "duration": 1.5, "speed": 0.5}
+    },
+    {
+      "rank": 1,
+      "clip": "my_clips/1_clip.mp4",
+      "start": 0.0,
+      "duration": 9.5,
+      "crop_x": 0.5,
+      "short_label": "あおりの末に即御用",
+      "caption_lines": ["散々あおった直後…", "まさかの覆面パトカーが赤色灯!!"],
+      "replay_caption_lines": ["スカッとする瞬間をスローで！", "完全に見られていた悪質運転！"],
+      "narration": "そして第1位！散々あおり運転を繰り返した直後、目の前で覆面パトカーに即確保！",
+      "replay": {"start": 5.0, "duration": 1.5, "speed": 0.5}
+    }
+  ]
+}

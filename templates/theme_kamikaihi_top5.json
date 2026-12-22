@@ -1,0 +1,65 @@
+{
+  "header_line1": "ドラレコが捉えた",
+  "header_line2": "奇跡の神回避 TOP5",
+  "voice": "ja-JP-KeitaNeural",
+  "voice_rate": "+18%",
+  "bgm_volume": 0.16,
+  "items": [
+    {
+      "rank": 5,
+      "clip": "my_clips/5_clip.mp4",
+      "start": 0.0,
+      "duration": 9.0,
+      "crop_x": 0.5,
+      "short_label": "死角から突然飛び出し",
+      "caption_lines": ["車の陰から突然の飛び出し！", "一瞬の急ブレーキで間一髪！"],
+      "narration": "第5位！完全な死角からの飛び出しを、反射神経だけで間一髪ストップ！"
+    },
+    {
+      "rank": 4,
+      "clip": "my_clips/4_clip.mp4",
+      "start": 0.0,
+      "duration": 9.0,
+      "crop_x": 0.5,
+      "short_label": "信号無視の車を回避",
+      "caption_lines": ["青信号で発進した直後…", "横から猛スピードで突っ込む！"],
+      "narration": "第4位！青信号で交差点に入った瞬間、信号無視の車を紙一重で回避！"
+    },
+    {
+      "rank": 3,
+      "clip": "my_clips/3_clip.mp4",
+      "start": 0.0,
+      "duration": 8.5,
+      "crop_x": 0.5,
+      "short_label": "雪道スピンをすり抜け",
+      "caption_lines": ["目の前で対向車がスピン！", "冷静なハンドルさばきで回避！"],
+      "replay_caption_lines": ["スローで神回避を確認！", "わずかな隙間を完璧に抜ける！"],
+      "narration": "第3位！雪道でスピンして突っ込んでくる車を、冷静な操作で見事に回避！",
+      "replay": {"start": 4.0, "duration": 1.5, "speed": 0.5}
+    },
+    {
+      "rank": 2,
+      "clip": "my_clips/2_clip.mp4",
+      "start": 0.0,
+      "duration": 8.5,
+      "crop_x": 0.5,
+      "short_label": "逆走車と正面衝突寸前",
+      "caption_lines": ["高速道路でまさかの逆走車！", "0.5秒の判断で命拾い…"],
+      "replay_caption_lines": ["0.5倍速で見ると鳥肌！", "一歩間違えば正面衝突だった…"],
+      "narration": "第2位！高速道路のカーブの先から逆走車が迫る中、紙一重で回避に成功！",
+      "replay": {"start": 4.0, "duration": 1.5, "speed": 0.5}
+    },
+    {
+      "rank": 1,
+      "clip": "my_clips/1_clip.mp4",
+      "start": 0.0,
+      "duration": 9.5,
+      "crop_x": 0.5,
+      "short_label": "36トン暴走車を神回避",
+      "caption_lines": ["ブレーキ故障の大型トラック！", "スクールバスと対向車の隙間を抜ける！"],
+      "replay_caption_lines": ["伝説の神回避を0.5倍速で！", "奇跡としか言えない瞬間！"],
+      "narration": "そして第1位！ブレーキが壊れた超大型トラックが、バスと対向車の間を紙一重ですり抜けます！",
+      "replay": {"start": 5.0, "duration": 1.5, "speed": 0.5}
+    }
+  ]
+}
